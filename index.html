@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maktab ul Ilm School Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Lucide icons for clean UI -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <img src="images/logo.png" alt="Maktab ul Ilm Logo" style="height: 36px; width: auto; max-width: 48px; border-radius: 6px; background-color: white; padding: 4px;">
+                    <span>Maktab ul Ilm</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#dashboard" class="nav-item active" data-target="dashboard">
+                    <i data-lucide="layout-dashboard"></i> Dashboard
+                </a>
+                <a href="#students" class="nav-item" data-target="students">
+                    <i data-lucide="users"></i> Students
+                </a>
+                <a href="#madrasa" class="nav-item" data-target="madrasa">
+                    <i data-lucide="book-open"></i> Madrasa Log
+                </a>
+                <a href="#academics" class="nav-item" data-target="academics">
+                    <i data-lucide="graduation-cap"></i> School Academics
+                </a>
+                <a href="#finance" class="nav-item" data-target="finance">
+                    <i data-lucide="wallet"></i> Finance
+                </a>
+                <a href="#reports" class="nav-item" data-target="reports">
+                    <i data-lucide="bar-chart-3"></i> Reports
+                </a>
+                <a href="#settings" class="nav-item" data-target="settings">
+                    <i data-lucide="settings"></i> Settings
+                </a>
+            </nav>
+            <div class="sidebar-footer" style="margin-top: auto; padding: 24px 16px; font-size: 0.75rem; color: #94a3b8; line-height: 1.4;">
+                Unified Management System<br>
+                Designed and Developed by<br>
+                Sikandar Hayat Baba
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-wrapper">
+            <header class="top-header">
+                <div class="header-search" style="position: relative; background: rgba(0, 0, 0, 0.2); border: 1px solid rgba(255, 255, 255, 0.1);">
+                    <i data-lucide="search" style="color: #cbd5e1;"></i>
+                    <input type="text" id="global-search-input" placeholder="Search students, staff..." style="color: white;">
+                    <div id="search-results-dropdown" style="display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); box-shadow: var(--shadow-lg); max-height: 400px; overflow-y: auto; z-index: 100;"></div>
+                </div>
+                <div class="header-actions">
+                    <div id="datetime-display" style="color: #e2e8f0; font-size: 0.85rem; font-weight: 500;">
+                        Wait loading... | Welcome, admin
+                    </div>
+                    <button class="icon-btn" style="color: #cbd5e1;"><i data-lucide="bell"></i></button>
+                    <div class="user-profile">
+                        <img src="https://ui-avatars.com/api/?name=Admin&background=0d3261&color=fff" alt="Admin">
+                    </div>
+                </div>
+            </header>
+
+            <main class="content-area" id="main-content">
+                <!-- Dynamic content will be loaded here -->
+            </main>
+        </div>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modal-container"></div>
+
+    <script src="js/store.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/modules/dashboard.js"></script>
+    <script src="js/modules/students.js"></script>
+    <script src="js/modules/teachers.js"></script>
+    <script src="js/modules/finance.js"></script>
+    <script src="js/modules/madrasa.js"></script>
+    <script src="js/modules/academics.js"></script>
+    <script src="js/modules/settings.js"></script>
+    <script src="js/modules/reports.js"></script>
+    
+    <!-- External library for Excel parsing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
